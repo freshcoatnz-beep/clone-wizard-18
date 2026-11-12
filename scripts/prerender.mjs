@@ -75,7 +75,7 @@ const routes = [
     title: 'Roof Painter Christchurch | Free Quote | 15-Year Warranty',
     description:
       'Local roof painters in Christchurch. Tile, metal & Colorsteel roof painting & restoration. Free quote in 24h. 15-year warranty. Call 022 0366586.',
-    h1: 'Roof Painter Christchurch — Professional Roof Painters & Roof Painting',
+    h1: 'Roof Painter Christchurch',
     intro:
       'Need a roof painter in Christchurch? Our roof painters specialise in roof painting, roof repainting and full roof restoration for concrete tile, metal and Colorsteel roofs across Canterbury.',
   },

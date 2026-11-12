@@ -157,8 +157,6 @@ const RoofPainting = () => {
           <div className="max-w-5xl mx-auto text-center text-white">
             <h1 className="text-3xl lg:text-5xl font-bold mb-8 leading-tight">
               Roof Painter Christchurch
-              <br />
-              Professional Roof Painters &amp; Roof Painting
             </h1>
             
             {/* Key points */}
